@@ -1,0 +1,533 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="1a8d5312-ec7c-4bb1-9059-6df86e823be6" name="Kishore@DESKTOP-RLLI704 2025-11-25 02:22:39" runUser="DESKTOP-RLLI704\Kishore" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-11-25T02:22:39.5066748+00:00" queuing="2025-11-25T02:22:39.5066752+00:00" start="2025-11-25T02:22:27.3162868+00:00" finish="2025-11-25T02:23:49.1248098+00:00" />
+  <TestSettings name="default" id="09d54057-19e1-4dc4-9dab-4c2a64573aab">
+    <Deployment runDeploymentRoot="Kishore_DESKTOP-RLLI704_2025-11-25_02_22_39" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="235d0fa4-a579-49ad-b41f-48dd55d844e2" testId="7b73d7ef-7d0c-5e76-3b06-36c9807575fb" testName="SubmitWithoutMandatoryFields(&quot;empty&quot;,&quot;2&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:06.2642550" startTime="2025-11-25T02:23:42.7412962+00:00" endTime="2025-11-25T02:23:49.0055515+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="235d0fa4-a579-49ad-b41f-48dd55d844e2">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (2.2s)&#xD;
+And test data for "empty" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("empty") (0.0s)&#xD;
+When the user clicks the "Submit" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Submit") (0.3s)&#xD;
+Then validation errors should be shown for missing mandatory fields&#xD;
+-&gt; done: SubmitSteps.ThenValidationErrorsShouldBeShownForMissingMandatoryFields() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2e7cd8c1-c17e-427c-ba58-970eaf10b9ee" testId="8041dbae-2361-6778-b67e-f13b7e00dd20" testName="ResetClearsAllData(&quot;all&quot;,&quot;1&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:07.9264670" startTime="2025-11-25T02:23:06.2173217+00:00" endTime="2025-11-25T02:23:14.1437887+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2e7cd8c1-c17e-427c-ba58-970eaf10b9ee">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.6s)&#xD;
+And test data for "all" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("all") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("all") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "all"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("all") (0.5s)&#xD;
+And user fills phone number and date of birth for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserFillsPhoneNumberAndDateOfBirth("all") (0.3s)&#xD;
+And user selects Country of Origin&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsCountryOfOrigin() (0.2s)&#xD;
+And user selects gender and communication checkbox for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsGenderAndCommunicationCheckboxFor("all") (0.3s)&#xD;
+And user enters address and selects car make for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersAddressAndSelectsCarMakeFor("all") (0.2s)&#xD;
+And user accepts Privacy Policy based on "all" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("all") (0.1s)&#xD;
+When the user clicks the "Reset" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Reset") (0.1s)&#xD;
+Then all entered data should be cleared and form returns to initial state&#xD;
+-&gt; done: ResetSteps.ThenAllEnteredDataShouldBeClearedAndFormReturnsToInitialState() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="77aac8ac-2307-493b-9cff-396dbe91a883" testId="2eaa8a3e-c001-7871-53e9-e667f2bdaaa0" testName="SubmitWithAllFields(&quot;all&quot;,&quot;1&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:08.7654420" startTime="2025-11-25T02:23:26.5735762+00:00" endTime="2025-11-25T02:23:35.3390196+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="77aac8ac-2307-493b-9cff-396dbe91a883">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.5s)&#xD;
+And test data for "all" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("all") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("all") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "all"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("all") (0.5s)&#xD;
+And user fills phone number and date of birth for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserFillsPhoneNumberAndDateOfBirth("all") (0.3s)&#xD;
+And user selects Country of Origin&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsCountryOfOrigin() (0.2s)&#xD;
+And user selects gender and communication checkbox for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsGenderAndCommunicationCheckboxFor("all") (0.4s)&#xD;
+And user enters address and selects car make for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersAddressAndSelectsCarMakeFor("all") (0.2s)&#xD;
+And user fills additional information in iframe for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserFillsAdditionalInformationInIframeFor("all") (0.3s)&#xD;
+And user uploads attachment file for "all"&#xD;
+-&gt; done: CommonSteps.WhenUserUploadsAttachmentFileFor("all") (0.1s)&#xD;
+And user accepts Privacy Policy based on "all" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("all") (0.1s)&#xD;
+When the user clicks the "Submit" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Submit") (0.3s)&#xD;
+Then the submitted application page should be displayed&#xD;
+-&gt; done: SubmitSteps.ThenTheSubmittedApplicationPageShouldBeDisplayed() (0.1s)&#xD;
+And the submitted details should be stored in a notepad file&#xD;
+-&gt; done: SubmitSteps.ThenTheSubmittedDetailsShouldBeStoredInANotepadFile() (0.6s)&#xD;
+And the Return button should be visible and navigates back to Get a Quote when clicked&#xD;
+-&gt; done: SubmitSteps.ThenTheReturnButtonShouldBeVisibleAndNavigatesBackToGetAQuoteWhenClicked() (0.2s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="ca9c1793-d73e-417d-adcc-c6c2e42b7dc3" testId="da64a87f-7b62-340a-f93f-4df0c6ebbbdc" testName="TC3_RefreshClearsDataAfterFillingFewFields(&quot;partial&quot;,&quot;2&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:06.3426840" startTime="2025-11-25T02:22:48.1414009+00:00" endTime="2025-11-25T02:22:54.4840856+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ca9c1793-d73e-417d-adcc-c6c2e42b7dc3">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.7s)&#xD;
+And test data for "partial" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("partial") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "partial"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("partial") (0.6s)&#xD;
+When the user clicks the "Refresh" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Refresh") (0.5s)&#xD;
+Then all entered data should be cleared and page reloads successfully&#xD;
+-&gt; done: RefreshSteps.ThenAllEnteredDataShouldBeClearedAndPageReloadsSuccessfully() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e97c5ad1-b4d6-4c1d-98ea-7cb227c8085a" testId="99e5b4c9-61d4-992d-b635-4cd7161ec4be" testName="TC1_RefreshClearsAllDataAfterFillingMandatoryFields(&quot;mandatory&quot;,&quot;0&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:09.8403310" startTime="2025-11-25T02:22:29.5795642+00:00" endTime="2025-11-25T02:22:39.4197884+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e97c5ad1-b4d6-4c1d-98ea-7cb227c8085a">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.5s)&#xD;
+And test data for "mandatory" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("mandatory") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("mandatory") (0.7s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("mandatory") (0.7s)&#xD;
+And user accepts Privacy Policy based on "mandatory" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("mandatory") (0.1s)&#xD;
+When the user clicks the "Refresh" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Refresh") (0.6s)&#xD;
+Then all entered data should be cleared and page reloads successfully&#xD;
+-&gt; done: RefreshSteps.ThenAllEnteredDataShouldBeClearedAndPageReloadsSuccessfully() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="32677266-a976-4e21-af21-d60b271f789c" testId="7d00c20d-f991-d0e0-7925-23594b97f3da" testName="ResetClearsMandatoryData(&quot;mandatory&quot;,&quot;0&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:06.7428390" startTime="2025-11-25T02:23:14.1440145+00:00" endTime="2025-11-25T02:23:20.8868536+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="32677266-a976-4e21-af21-d60b271f789c">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.7s)&#xD;
+And test data for "mandatory" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("mandatory") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("mandatory") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("mandatory") (0.6s)&#xD;
+When the user clicks the "Reset" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Reset") (0.1s)&#xD;
+Then all entered data should be cleared and form returns to initial state&#xD;
+-&gt; done: ResetSteps.ThenAllEnteredDataShouldBeClearedAndFormReturnsToInitialState() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c65f8670-c888-4df7-95bc-8ce3645fe830" testId="aeab293b-56c4-411f-e30f-eea09fa502bd" testName="ResetOnEmptyForm(&quot;empty&quot;,&quot;3&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:05.6708950" startTime="2025-11-25T02:23:20.8927782+00:00" endTime="2025-11-25T02:23:26.5636741+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c65f8670-c888-4df7-95bc-8ce3645fe830">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.9s)&#xD;
+And test data for "empty" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("empty") (0.0s)&#xD;
+When the user clicks the "Reset" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Reset") (0.1s)&#xD;
+Then the form should remain empty and no error is shown&#xD;
+-&gt; done: ResetSteps.ThenTheFormShouldRemainEmptyAndNoErrorIsShown() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="03bada02-6d64-48f8-9dd5-56ec56a66cf8" testId="d01dd2bc-24f7-2301-9bef-24235300aa56" testName="ResetAfterPartialFill(&quot;partial&quot;,&quot;2&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:06.2516610" startTime="2025-11-25T02:22:59.9653513+00:00" endTime="2025-11-25T02:23:06.2170127+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="03bada02-6d64-48f8-9dd5-56ec56a66cf8">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.8s)&#xD;
+And test data for "partial" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("partial") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "partial"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("partial") (0.7s)&#xD;
+When the user clicks the "Reset" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Reset") (0.1s)&#xD;
+Then all entered data should be cleared and form returns to initial state&#xD;
+-&gt; done: ResetSteps.ThenAllEnteredDataShouldBeClearedAndFormReturnsToInitialState() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="5e96dc92-1c40-48f8-8a2f-517578c088fb" testId="68043ef1-dba1-4026-c9aa-ac4adec96799" testName="TC4_RefreshOnEmptyForm(&quot;empty&quot;,&quot;3&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:05.4576220" startTime="2025-11-25T02:22:54.4920614+00:00" endTime="2025-11-25T02:22:59.9496845+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5e96dc92-1c40-48f8-8a2f-517578c088fb">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.5s)&#xD;
+And test data for "empty" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("empty") (0.0s)&#xD;
+When the user clicks the "Refresh" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Refresh") (0.5s)&#xD;
+Then the form should remain empty and page reloads without error&#xD;
+-&gt; done: RefreshSteps.ThenTheFormShouldRemainEmptyAndPageReloadsWithoutError() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3360a9da-359e-403c-98b3-cc2255600ec5" testId="fa80e51a-c9a6-ee16-bc70-c5e35189bfd0" testName="TC2_RefreshClearsAllDataAfterFillingAllFields(&quot;all&quot;,&quot;1&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:08.7172460" startTime="2025-11-25T02:22:39.4239271+00:00" endTime="2025-11-25T02:22:48.1411730+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3360a9da-359e-403c-98b3-cc2255600ec5">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.5s)&#xD;
+And test data for "all" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("all") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("all") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "all"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("all") (0.5s)&#xD;
+And user fills phone number and date of birth for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserFillsPhoneNumberAndDateOfBirth("all") (0.3s)&#xD;
+And user selects Country of Origin&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsCountryOfOrigin() (0.2s)&#xD;
+And user selects gender and communication checkbox for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsGenderAndCommunicationCheckboxFor("all") (0.3s)&#xD;
+And user enters address and selects car make for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersAddressAndSelectsCarMakeFor("all") (0.2s)&#xD;
+And user accepts Privacy Policy based on "all" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("all") (0.1s)&#xD;
+When the user clicks the "Refresh" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Refresh") (0.9s)&#xD;
+Then all entered data should be cleared and page reloads successfully&#xD;
+-&gt; done: RefreshSteps.ThenAllEnteredDataShouldBeClearedAndPageReloadsSuccessfully() (0.1s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="5fa03759-e7f8-4709-bdc7-5aff2ef4f1de" testId="d629bad8-131b-d637-3019-667b84027c01" testName="SubmitWithMandatoryFields(&quot;mandatory&quot;,&quot;0&quot;,null)" computerName="DESKTOP-RLLI704" duration="00:00:07.4020870" startTime="2025-11-25T02:23:35.3391318+00:00" endTime="2025-11-25T02:23:42.7412191+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5fa03759-e7f8-4709-bdc7-5aff2ef4f1de">
+      <Output>
+        <StdOut>Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.6s)&#xD;
+And test data for "mandatory" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("mandatory") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("mandatory") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("mandatory") (0.5s)&#xD;
+And user accepts Privacy Policy based on "mandatory" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("mandatory") (0.1s)&#xD;
+When the user clicks the "Submit" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Submit") (0.1s)&#xD;
+Then the user should see "Submitted Application"&#xD;
+-&gt; done: CommonSteps.ThenTheUserShouldSee("Submitted Applica...") (0.2s)&#xD;
+Then the submitted application page should be displayed&#xD;
+-&gt; done: SubmitSteps.ThenTheSubmittedApplicationPageShouldBeDisplayed() (0.2s)&#xD;
+And the submitted details should be stored in a notepad file&#xD;
+-&gt; done: SubmitSteps.ThenTheSubmittedDetailsShouldBeStoredInANotepadFile() (0.3s)&#xD;
+And the Return button should be visible and navigates back to Get a Quote when clicked&#xD;
+-&gt; done: SubmitSteps.ThenTheReturnButtonShouldBeVisibleAndNavigatesBackToGetAQuoteWhenClicked() (0.2s)</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="SubmitWithoutMandatoryFields(&quot;empty&quot;,&quot;2&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="7b73d7ef-7d0c-5e76-3b06-36c9807575fb">
+      <Execution id="235d0fa4-a579-49ad-b41f-48dd55d844e2" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.SubmitQuoteFunctionalityFeature" name="SubmitWithoutMandatoryFields(&quot;empty&quot;,&quot;2&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="ResetOnEmptyForm(&quot;empty&quot;,&quot;3&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="aeab293b-56c4-411f-e30f-eea09fa502bd">
+      <Execution id="c65f8670-c888-4df7-95bc-8ce3645fe830" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.ResetButtonFunctionalityFeature" name="ResetOnEmptyForm(&quot;empty&quot;,&quot;3&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="ResetAfterPartialFill(&quot;partial&quot;,&quot;2&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="d01dd2bc-24f7-2301-9bef-24235300aa56">
+      <Execution id="03bada02-6d64-48f8-9dd5-56ec56a66cf8" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.ResetButtonFunctionalityFeature" name="ResetAfterPartialFill(&quot;partial&quot;,&quot;2&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="TC1_RefreshClearsAllDataAfterFillingMandatoryFields(&quot;mandatory&quot;,&quot;0&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="99e5b4c9-61d4-992d-b635-4cd7161ec4be">
+      <Execution id="e97c5ad1-b4d6-4c1d-98ea-7cb227c8085a" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.RefreshButtonFunctionalityFeature" name="TC1_RefreshClearsAllDataAfterFillingMandatoryFields(&quot;mandatory&quot;,&quot;0&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="ResetClearsAllData(&quot;all&quot;,&quot;1&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="8041dbae-2361-6778-b67e-f13b7e00dd20">
+      <Execution id="2e7cd8c1-c17e-427c-ba58-970eaf10b9ee" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.ResetButtonFunctionalityFeature" name="ResetClearsAllData(&quot;all&quot;,&quot;1&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="TC4_RefreshOnEmptyForm(&quot;empty&quot;,&quot;3&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="68043ef1-dba1-4026-c9aa-ac4adec96799">
+      <Execution id="5e96dc92-1c40-48f8-8a2f-517578c088fb" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.RefreshButtonFunctionalityFeature" name="TC4_RefreshOnEmptyForm(&quot;empty&quot;,&quot;3&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="ResetClearsMandatoryData(&quot;mandatory&quot;,&quot;0&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="7d00c20d-f991-d0e0-7925-23594b97f3da">
+      <Execution id="32677266-a976-4e21-af21-d60b271f789c" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.ResetButtonFunctionalityFeature" name="ResetClearsMandatoryData(&quot;mandatory&quot;,&quot;0&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="SubmitWithMandatoryFields(&quot;mandatory&quot;,&quot;0&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="d629bad8-131b-d637-3019-667b84027c01">
+      <Execution id="5fa03759-e7f8-4709-bdc7-5aff2ef4f1de" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.SubmitQuoteFunctionalityFeature" name="SubmitWithMandatoryFields(&quot;mandatory&quot;,&quot;0&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="SubmitWithAllFields(&quot;all&quot;,&quot;1&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="2eaa8a3e-c001-7871-53e9-e667f2bdaaa0">
+      <Execution id="77aac8ac-2307-493b-9cff-396dbe91a883" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.SubmitQuoteFunctionalityFeature" name="SubmitWithAllFields(&quot;all&quot;,&quot;1&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="TC3_RefreshClearsDataAfterFillingFewFields(&quot;partial&quot;,&quot;2&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="da64a87f-7b62-340a-f93f-4df0c6ebbbdc">
+      <Execution id="ca9c1793-d73e-417d-adcc-c6c2e42b7dc3" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.RefreshButtonFunctionalityFeature" name="TC3_RefreshClearsDataAfterFillingFewFields(&quot;partial&quot;,&quot;2&quot;,null)" />
+    </UnitTest>
+    <UnitTest name="TC2_RefreshClearsAllDataAfterFillingAllFields(&quot;all&quot;,&quot;1&quot;,null)" storage="c:\users\kishore\source\repos\quoteautomationframework\quoteautomationframework\bin\debug\net6.0\quoteautomationframework.dll" id="fa80e51a-c9a6-ee16-bc70-c5e35189bfd0">
+      <Execution id="3360a9da-359e-403c-98b3-cc2255600ec5" />
+      <TestMethod codeBase="C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="QuoteAutomationFramework.Features.RefreshButtonFunctionalityFeature" name="TC2_RefreshClearsAllDataAfterFillingAllFields(&quot;all&quot;,&quot;1&quot;,null)" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="7b73d7ef-7d0c-5e76-3b06-36c9807575fb" executionId="235d0fa4-a579-49ad-b41f-48dd55d844e2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8041dbae-2361-6778-b67e-f13b7e00dd20" executionId="2e7cd8c1-c17e-427c-ba58-970eaf10b9ee" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2eaa8a3e-c001-7871-53e9-e667f2bdaaa0" executionId="77aac8ac-2307-493b-9cff-396dbe91a883" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="da64a87f-7b62-340a-f93f-4df0c6ebbbdc" executionId="ca9c1793-d73e-417d-adcc-c6c2e42b7dc3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="99e5b4c9-61d4-992d-b635-4cd7161ec4be" executionId="e97c5ad1-b4d6-4c1d-98ea-7cb227c8085a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d00c20d-f991-d0e0-7925-23594b97f3da" executionId="32677266-a976-4e21-af21-d60b271f789c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aeab293b-56c4-411f-e30f-eea09fa502bd" executionId="c65f8670-c888-4df7-95bc-8ce3645fe830" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d01dd2bc-24f7-2301-9bef-24235300aa56" executionId="03bada02-6d64-48f8-9dd5-56ec56a66cf8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68043ef1-dba1-4026-c9aa-ac4adec96799" executionId="5e96dc92-1c40-48f8-8a2f-517578c088fb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa80e51a-c9a6-ee16-bc70-c5e35189bfd0" executionId="3360a9da-359e-403c-98b3-cc2255600ec5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d629bad8-131b-d637-3019-667b84027c01" executionId="5fa03759-e7f8-4709-bdc7-5aff2ef4f1de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="11" executed="11" passed="11" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.6.0.0: Test execution started&#xD;
+Running all tests in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\QuoteAutomationFramework.dll&#xD;
+   NUnit3TestExecutor discovered 11 of 11 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59729&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59729.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.5s)&#xD;
+And test data for "mandatory" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("mandatory") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("mandatory") (0.7s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("mandatory") (0.7s)&#xD;
+And user accepts Privacy Policy based on "mandatory" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("mandatory") (0.1s)&#xD;
+When the user clicks the "Refresh" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Refresh") (0.6s)&#xD;
+Then all entered data should be cleared and page reloads successfully&#xD;
+-&gt; done: RefreshSteps.ThenAllEnteredDataShouldBeClearedAndPageReloadsSuccessfully() (0.1s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59751&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59751.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.5s)&#xD;
+And test data for "all" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("all") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("all") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "all"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("all") (0.5s)&#xD;
+And user fills phone number and date of birth for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserFillsPhoneNumberAndDateOfBirth("all") (0.3s)&#xD;
+And user selects Country of Origin&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsCountryOfOrigin() (0.2s)&#xD;
+And user selects gender and communication checkbox for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsGenderAndCommunicationCheckboxFor("all") (0.3s)&#xD;
+And user enters address and selects car make for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersAddressAndSelectsCarMakeFor("all") (0.2s)&#xD;
+And user accepts Privacy Policy based on "all" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("all") (0.1s)&#xD;
+When the user clicks the "Refresh" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Refresh") (0.9s)&#xD;
+Then all entered data should be cleared and page reloads successfully&#xD;
+-&gt; done: RefreshSteps.ThenAllEnteredDataShouldBeClearedAndPageReloadsSuccessfully() (0.1s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59775&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59775.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.7s)&#xD;
+And test data for "partial" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("partial") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "partial"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("partial") (0.6s)&#xD;
+When the user clicks the "Refresh" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Refresh") (0.5s)&#xD;
+Then all entered data should be cleared and page reloads successfully&#xD;
+-&gt; done: RefreshSteps.ThenAllEnteredDataShouldBeClearedAndPageReloadsSuccessfully() (0.1s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59801&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59801.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.5s)&#xD;
+And test data for "empty" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("empty") (0.0s)&#xD;
+When the user clicks the "Refresh" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Refresh") (0.5s)&#xD;
+Then the form should remain empty and page reloads without error&#xD;
+-&gt; done: RefreshSteps.ThenTheFormShouldRemainEmptyAndPageReloadsWithoutError() (0.1s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59820&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59820.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.8s)&#xD;
+And test data for "partial" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("partial") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "partial"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("partial") (0.7s)&#xD;
+When the user clicks the "Reset" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Reset") (0.1s)&#xD;
+Then all entered data should be cleared and form returns to initial state&#xD;
+-&gt; done: ResetSteps.ThenAllEnteredDataShouldBeClearedAndFormReturnsToInitialState() (0.1s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59842&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59842.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.6s)&#xD;
+And test data for "all" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("all") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("all") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "all"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("all") (0.5s)&#xD;
+And user fills phone number and date of birth for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserFillsPhoneNumberAndDateOfBirth("all") (0.3s)&#xD;
+And user selects Country of Origin&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsCountryOfOrigin() (0.2s)&#xD;
+And user selects gender and communication checkbox for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsGenderAndCommunicationCheckboxFor("all") (0.3s)&#xD;
+And user enters address and selects car make for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersAddressAndSelectsCarMakeFor("all") (0.2s)&#xD;
+And user accepts Privacy Policy based on "all" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("all") (0.1s)&#xD;
+When the user clicks the "Reset" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Reset") (0.1s)&#xD;
+Then all entered data should be cleared and form returns to initial state&#xD;
+-&gt; done: ResetSteps.ThenAllEnteredDataShouldBeClearedAndFormReturnsToInitialState() (0.1s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59863&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59863.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.7s)&#xD;
+And test data for "mandatory" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("mandatory") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("mandatory") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("mandatory") (0.6s)&#xD;
+When the user clicks the "Reset" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Reset") (0.1s)&#xD;
+Then all entered data should be cleared and form returns to initial state&#xD;
+-&gt; done: ResetSteps.ThenAllEnteredDataShouldBeClearedAndFormReturnsToInitialState() (0.1s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59887&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59887.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.9s)&#xD;
+And test data for "empty" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("empty") (0.0s)&#xD;
+When the user clicks the "Reset" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Reset") (0.1s)&#xD;
+Then the form should remain empty and no error is shown&#xD;
+-&gt; done: ResetSteps.ThenTheFormShouldRemainEmptyAndNoErrorIsShown() (0.1s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59910&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59910.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.5s)&#xD;
+And test data for "all" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("all") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("all") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "all"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("all") (0.5s)&#xD;
+And user fills phone number and date of birth for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserFillsPhoneNumberAndDateOfBirth("all") (0.3s)&#xD;
+And user selects Country of Origin&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsCountryOfOrigin() (0.2s)&#xD;
+And user selects gender and communication checkbox for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserSelectsGenderAndCommunicationCheckboxFor("all") (0.4s)&#xD;
+And user enters address and selects car make for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersAddressAndSelectsCarMakeFor("all") (0.2s)&#xD;
+And user fills additional information in iframe for "all"&#xD;
+-&gt; done: CommonSteps.GivenUserFillsAdditionalInformationInIframeFor("all") (0.3s)&#xD;
+And user uploads attachment file for "all"&#xD;
+-&gt; done: CommonSteps.WhenUserUploadsAttachmentFileFor("all") (0.1s)&#xD;
+And user accepts Privacy Policy based on "all" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("all") (0.1s)&#xD;
+When the user clicks the "Submit" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Submit") (0.3s)&#xD;
+Then the submitted application page should be displayed&#xD;
+-&gt; done: SubmitSteps.ThenTheSubmittedApplicationPageShouldBeDisplayed() (0.1s)&#xD;
+And the submitted details should be stored in a notepad file&#xD;
+-&gt; done: SubmitSteps.ThenTheSubmittedDetailsShouldBeStoredInANotepadFile() (0.6s)&#xD;
+And the Return button should be visible and navigates back to Get a Quote when clicked&#xD;
+-&gt; done: SubmitSteps.ThenTheReturnButtonShouldBeVisibleAndNavigatesBackToGetAQuoteWhenClicked() (0.2s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59935&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59935.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (1.6s)&#xD;
+And test data for "mandatory" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("mandatory") (0.0s)&#xD;
+And user enters username, email, password and confirmPassword for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenUserEntersUsernameEmailPasswordAndConfirmPassword("mandatory") (0.6s)&#xD;
+And clicks on Name and navigates to subscreen&#xD;
+-&gt; done: CommonSteps.GivenClicksOnNameAndNavigatesToSubscreen() (0.2s)&#xD;
+And enters subscreen names and clicks Save for "mandatory"&#xD;
+-&gt; done: CommonSteps.GivenEntersSubscreenNamesAndClicksSave("mandatory") (0.5s)&#xD;
+And user accepts Privacy Policy based on "mandatory" data&#xD;
+-&gt; done: CommonSteps.GivenUserAcceptsPrivacyPolicyBasedOnData("mandatory") (0.1s)&#xD;
+When the user clicks the "Submit" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Submit") (0.1s)&#xD;
+Then the user should see "Submitted Application"&#xD;
+-&gt; done: CommonSteps.ThenTheUserShouldSee("Submitted Applica...") (0.2s)&#xD;
+Then the submitted application page should be displayed&#xD;
+-&gt; done: SubmitSteps.ThenTheSubmittedApplicationPageShouldBeDisplayed() (0.2s)&#xD;
+And the submitted details should be stored in a notepad file&#xD;
+-&gt; done: SubmitSteps.ThenTheSubmittedDetailsShouldBeStoredInANotepadFile() (0.3s)&#xD;
+And the Return button should be visible and navigates back to Get a Quote when clicked&#xD;
+-&gt; done: SubmitSteps.ThenTheReturnButtonShouldBeVisibleAndNavigatesBackToGetAQuoteWhenClicked() (0.2s)&#xD;
+&#xD;
+Starting ChromeDriver 142.0.7444.175 (302067f14a4ea3f42001580e6101fa25ed343445-refs/branch-heads/7444@{#2749}) on port 59988&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 59988.&#xD;
+Given the user is on the "Get a Quote" page&#xD;
+-&gt; done: CommonSteps.GivenTheUserIsOnTheGetAQuotePage() (2.2s)&#xD;
+And test data for "empty" is loaded from CSV&#xD;
+-&gt; done: CommonSteps.GivenTestDataForScenarioTypeIsLoadedFromCsv("empty") (0.0s)&#xD;
+When the user clicks the "Submit" button&#xD;
+-&gt; done: CommonSteps.WhenTheUserClicksTheButton("Submit") (0.3s)&#xD;
+Then validation errors should be shown for missing mandatory fields&#xD;
+-&gt; done: SubmitSteps.ThenValidationErrorsShouldBeShownForMissingMandatoryFields() (0.1s)&#xD;
+&#xD;
+NUnit Adapter 4.6.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

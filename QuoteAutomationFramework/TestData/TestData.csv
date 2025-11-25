@@ -1,0 +1,5 @@
+scenarioType,username,email,password,confirmPassword,firstName,middleName,lastName,phone,dateOfBirth,address,carMake,textMessage,contactPersonName,contactPersonPhone,allowedToContact,acceptPrivacy,gender,attachmentFilePath
+mandatory,testuser,test@test.com,Pass123!,Pass123!,Test,,User,1131233330,01/01/1990,Some Street,Ford,true,Rasika,9876543210,,I have read and accept Privacy Policy.,,
+all,fulluser,full@test.com,Pass123!,Pass123!,Full,M,User,2222222222,02/02/1992,Another Street,Toyota,true,FullContact,8888888888,I allow to contact me via email or phone,I have read and accept Privacy Policy.,Female,TestData/Attachment/Capture.JPG
+partial,partialuser,partial@test.com,Pass123!,Pass123!,Partial,,User,3333333333,,,Ford,false,,,,,,
+empty,,,,,,,,,,,,,,,,,,,

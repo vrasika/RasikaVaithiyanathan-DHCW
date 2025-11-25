@@ -1,0 +1,560 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\utilities\\textfilestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\utilities\\textfilestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\stepdefinitions\\submitsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\stepdefinitions\\submitsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\pages\\submittedapplicationpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\pages\\submittedapplicationpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\logs\\automation.log||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\logs\\automation.log||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\config\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\config\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\features\\refresh.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\features\\refresh.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\.azure-pipelines.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\.azure-pipelines.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\allureconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\allureconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\drivers\\webdriverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\drivers\\webdriverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\config\\reqnroll.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\config\\reqnroll.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\utilities\\webutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\utilities\\webutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\utilities\\pathutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\utilities\\pathutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\utilities\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\utilities\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\utilities\\csvdatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\utilities\\csvdatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\utilities\\configreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\utilities\\configreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\utilities\\locatorhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\utilities\\locatorhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\pages\\quotepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\pages\\quotepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\stepdefinitions\\resetsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\stepdefinitions\\resetsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\stepdefinitions\\commonsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\stepdefinitions\\commonsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\features\\submit.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\features\\submit.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\testdata\\testdata.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\testdata\\testdata.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\features\\reset.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\features\\reset.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\stepdefinitions\\refreshsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\stepdefinitions\\refreshsteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\reports\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\reports\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\hooks\\hooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\hooks\\hooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\quoteautomationframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\quoteautomationframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\.nuget\\packages\\allure.commons\\3.5.0.73\\contentfiles\\any\\netstandard2.0\\allureconfig.template.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Kishore\\.nuget\\packages\\selenium.webdriver.chromedriver\\142.0.7444.17500\\build\\Selenium.WebDriver.ChromeDriver.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\features\\submit.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\features\\submit.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\features\\reset.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\features\\reset.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|c:\\users\\kishore\\source\\repos\\quoteautomationframework\\quoteautomationframework\\features\\refresh.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9114E09-5E65-8942-4364-79DF350BE550}|QuoteAutomationFramework\\QuoteAutomationFramework.csproj|solutionrelative:quoteautomationframework\\features\\refresh.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SubmitSteps.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\StepDefinitions\\SubmitSteps.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\StepDefinitions\\SubmitSteps.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\StepDefinitions\\SubmitSteps.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\StepDefinitions\\SubmitSteps.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAtwGoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:11:02.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Config\\appsettings.json",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Config\\appsettings.json",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Config\\appsettings.json",
+              "RelativeToolTip": "QuoteAutomationFramework\\Config\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T23:53:37.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "automation.log",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Logs\\automation.log",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Logs\\automation.log",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Logs\\automation.log",
+              "RelativeToolTip": "QuoteAutomationFramework\\Logs\\automation.log",
+              "ViewState": "AgIAADUEAAAAADgzMzPbvwAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHgSURBVEhLtZVdTsJAFIWroTyDK3ELJuCbsA1ZhQRFRETkV6yV8AAsgAI\u002BugW3wAr0RUop7Tj3dmagtLXFhJOc3mEynXu\u002BSWmlg4oQcsSGqOFwSKcIzAcY7rFZdeZkWf42DOMsl7v8ZNsEazAYEMuyXF5zr7nXWG3bJqPRiMznc6Kqb1\u002BtdueUbePSMasoSASiN0sW2AJbwrSRMKwBJZNJKZVOJeJx\u002BaPRbHma\u002BDbAqzOMpBPa5DydxiZsSijGKoo30MZjrH8pm81iVRQFKygmxxNs6K9\u002Bv4/nvlqZ1CticBuOl8IGWS4NogsviWmuSe2p7uH2EMAKTQsn2FUmkxUnEKher4dPjH9ymjogva47BNXHWhgBXCRpomnOxB6KRKCqKhJsznoneUD6BSOoPFSjEUwnByJQlFf8l7rTO6ndyalZcm7TNEn5vhJG4CD8h\u002BAikwkn6HZf8F3jSSu8OfNt/yx0sqIEpbtyOAGsmE4nzsQeikTQ7jwTkxKItCyxX2qenBsIirelcAJAmB2KoNlq4/Psl1Z4K/UuQeGmGIGA6n02xbqPgIBuwH4FqN5o4vMMKYOSBhkI8oVrTwfPBwdWxOQYWt7D/P5duT768D7HJhFtU9MBVj5XyF\u002B59jywJOkX7ucXnGOxDX8AAAAASUVORK5CYII=",
+              "WhenOpened": "2025-11-25T10:25:17.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SubmittedApplicationPage.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Pages\\SubmittedApplicationPage.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Pages\\SubmittedApplicationPage.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Pages\\SubmittedApplicationPage.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Pages\\SubmittedApplicationPage.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:06:24.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TextFileStore.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\TextFileStore.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Utilities\\TextFileStore.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\TextFileStore.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Utilities\\TextFileStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:04:27.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Refresh.feature",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Refresh.feature",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Features\\Refresh.feature",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Refresh.feature",
+              "RelativeToolTip": "QuoteAutomationFramework\\Features\\Refresh.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-24T13:20:24.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": ".azure-pipelines.yml",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\.azure-pipelines.yml",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\.azure-pipelines.yml",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\.azure-pipelines.yml",
+              "RelativeToolTip": "QuoteAutomationFramework\\.azure-pipelines.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-11-25T01:16:11.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "allureConfig.json",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\allureConfig.json",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\allureConfig.json",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\allureConfig.json",
+              "RelativeToolTip": "QuoteAutomationFramework\\allureConfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T00:58:16.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WebDriverFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Drivers\\WebDriverFactory.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Drivers\\WebDriverFactory.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Drivers\\WebDriverFactory.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Drivers\\WebDriverFactory.cs",
+              "ViewState": "AgIAABkAAABAMjMzMzMiwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:06:40.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "reqnroll.json",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Config\\reqnroll.json",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Config\\reqnroll.json",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Config\\reqnroll.json",
+              "RelativeToolTip": "QuoteAutomationFramework\\Config\\reqnroll.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T17:00:16.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WebUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\WebUtils.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Utilities\\WebUtils.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\WebUtils.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Utilities\\WebUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:15:16.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PathUtils.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\PathUtils.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Utilities\\PathUtils.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\PathUtils.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Utilities\\PathUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T00:01:29.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\Logger.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Utilities\\Logger.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\Logger.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Utilities\\Logger.cs",
+              "ViewState": "AgIAACUAAACAzMzMzMwewCgAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:15:38.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CsvDataReader.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\CsvDataReader.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Utilities\\CsvDataReader.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\CsvDataReader.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Utilities\\CsvDataReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:35:49.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConfigReader.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\ConfigReader.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Utilities\\ConfigReader.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\ConfigReader.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Utilities\\ConfigReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:01:44.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LocatorHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\LocatorHelper.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Utilities\\LocatorHelper.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Utilities\\LocatorHelper.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Utilities\\LocatorHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:03:20.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuotePage.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Pages\\QuotePage.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Pages\\QuotePage.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Pages\\QuotePage.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Pages\\QuotePage.cs",
+              "ViewState": "AgIAAAsAAAAANTMzM1M9wNUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:17:19.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ResetSteps.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\StepDefinitions\\ResetSteps.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\StepDefinitions\\ResetSteps.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\StepDefinitions\\ResetSteps.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\StepDefinitions\\ResetSteps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:10:39.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CommonSteps.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\StepDefinitions\\CommonSteps.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\StepDefinitions\\CommonSteps.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\StepDefinitions\\CommonSteps.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\StepDefinitions\\CommonSteps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T23:20:56.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Submit.feature",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Submit.feature",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Features\\Submit.feature",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Submit.feature",
+              "RelativeToolTip": "QuoteAutomationFramework\\Features\\Submit.feature",
+              "ViewState": "AgIAABkAAAAAAAAAAAB0PTgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-25T10:56:50.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Reset.feature",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Reset.feature",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Features\\Reset.feature",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Reset.feature",
+              "RelativeToolTip": "QuoteAutomationFramework\\Features\\Reset.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-24T17:45:08.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TestData.csv",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\TestData\\TestData.csv",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\TestData\\TestData.csv",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\TestData\\TestData.csv",
+              "RelativeToolTip": "QuoteAutomationFramework\\TestData\\TestData.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAD3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2025-11-24T20:49:34.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RefreshSteps.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\StepDefinitions\\RefreshSteps.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\StepDefinitions\\RefreshSteps.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\StepDefinitions\\RefreshSteps.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\StepDefinitions\\RefreshSteps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:10:05.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Reports\\index.html",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Reports\\index.html",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Reports\\index.html",
+              "RelativeToolTip": "QuoteAutomationFramework\\Reports\\index.html",
+              "ViewState": "AgIAANwCAAAAADEzMzPbvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-25T10:26:35.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Hooks.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Hooks\\Hooks.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Hooks\\Hooks.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Hooks\\Hooks.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Hooks\\Hooks.cs",
+              "ViewState": "AgIAAH0AAAAA0szMzEwdwIsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T13:18:00.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QuoteAutomationFramework.csproj",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\QuoteAutomationFramework.csproj",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\QuoteAutomationFramework.csproj",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\QuoteAutomationFramework.csproj",
+              "RelativeToolTip": "QuoteAutomationFramework\\QuoteAutomationFramework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-24T13:12:30.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "allureConfig.Template.json",
+              "DocumentMoniker": "C:\\Users\\Kishore\\.nuget\\packages\\allure.commons\\3.5.0.73\\contentFiles\\any\\netstandard2.0\\allureConfig.Template.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\allure.commons\\3.5.0.73\\contentFiles\\any\\netstandard2.0\\allureConfig.Template.json",
+              "ToolTip": "C:\\Users\\Kishore\\.nuget\\packages\\allure.commons\\3.5.0.73\\contentFiles\\any\\netstandard2.0\\allureConfig.Template.json [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\allure.commons\\3.5.0.73\\contentFiles\\any\\netstandard2.0\\allureConfig.Template.json [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T01:15:48.787Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Selenium.WebDriver.ChromeDriver.targets",
+              "DocumentMoniker": "C:\\Users\\Kishore\\.nuget\\packages\\selenium.webdriver.chromedriver\\142.0.7444.17500\\build\\Selenium.WebDriver.ChromeDriver.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\selenium.webdriver.chromedriver\\142.0.7444.17500\\build\\Selenium.WebDriver.ChromeDriver.targets",
+              "ToolTip": "C:\\Users\\Kishore\\.nuget\\packages\\selenium.webdriver.chromedriver\\142.0.7444.17500\\build\\Selenium.WebDriver.ChromeDriver.targets",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\selenium.webdriver.chromedriver\\142.0.7444.17500\\build\\Selenium.WebDriver.ChromeDriver.targets",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAswF0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-24T19:08:14.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Refresh.feature.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Refresh.feature.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Features\\Refresh.feature.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Refresh.feature.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Features\\Refresh.feature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:59:20.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Reset.feature.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Reset.feature.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Features\\Reset.feature.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Reset.feature.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Features\\Reset.feature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T18:00:16.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.100\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAswAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-24T18:08:37.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Submit.feature.cs",
+              "DocumentMoniker": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Submit.feature.cs",
+              "RelativeDocumentMoniker": "QuoteAutomationFramework\\Features\\Submit.feature.cs",
+              "ToolTip": "C:\\Users\\Kishore\\source\\repos\\QuoteAutomationFramework\\QuoteAutomationFramework\\Features\\Submit.feature.cs",
+              "RelativeToolTip": "QuoteAutomationFramework\\Features\\Submit.feature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T18:00:23.852Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

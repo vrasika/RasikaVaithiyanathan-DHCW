@@ -1,0 +1,1803 @@
+2025-11-25 01:04:58.477 [STEP] ===== Start Scenario: TC4_Refresh on empty form =====
+2025-11-25 01:04:58.482 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:04:58.484 [INFO] Creating WebDriver: chrome
+2025-11-25 01:05:10.001 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:05:10.738 [STEP] Executing: the user is on the "Get a Quote" page
+2025-11-25 01:05:10.761 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:05:10.765 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:05:10.793 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:05:13.081 [STEP] Executing: test data for "empty" is loaded from CSV
+2025-11-25 01:05:13.092 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 01:05:13.094 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 01:05:13.098 [INFO] Loaded 4 CSV rows
+2025-11-25 01:05:13.110 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 01:05:13.163 [STEP] Executing: the user clicks the "Refresh" button
+2025-11-25 01:05:14.013 [INFO] Clicked button: Refresh
+2025-11-25 01:05:14.049 [STEP] Executing: the form should remain empty and page reloads without error
+2025-11-25 01:05:14.051 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:05:14.055 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:05:14.341 [STEP] Scenario PASSED
+2025-11-25 01:05:15.029 [INFO] Driver disposed.
+2025-11-25 01:05:15.030 [INFO] ===== End Scenario =====
+2025-11-25 01:17:31.496 [STEP] ===== START SCENARIO: TC4_Refresh on empty form =====
+2025-11-25 01:17:31.500 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:17:31.501 [INFO] Creating WebDriver: chrome
+2025-11-25 01:17:39.296 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:17:40.069 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:17:40.343 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:17:40.378 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:17:40.399 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:17:42.277 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 01:17:42.281 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 01:17:42.282 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 01:17:42.286 [INFO] Loaded 4 CSV rows
+2025-11-25 01:17:42.295 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 01:17:42.300 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:17:42.828 [INFO] Clicked button: Refresh
+2025-11-25 01:17:42.884 [STEP] Executing Step: the form should remain empty and page reloads without error
+2025-11-25 01:17:42.886 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:17:42.887 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:17:43.002 [STEP] Scenario PASSED: TC4_Refresh on empty form
+2025-11-25 01:17:43.015 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:17:43.678 [INFO] Driver disposed.
+2025-11-25 01:17:43.679 [STEP] ===== END SCENARIO =====
+2025-11-25 01:32:35.353 [STEP] ===== START SCENARIO: TC1_Refresh clears all data after filling mandatory fields =====
+2025-11-25 01:32:35.358 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:32:35.361 [INFO] Creating WebDriver: chrome
+2025-11-25 01:32:39.367 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:32:39.931 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:32:39.944 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:32:39.946 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:32:39.949 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:32:41.457 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 01:32:41.460 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 01:32:41.461 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 01:32:41.463 [INFO] Loaded 4 CSV rows
+2025-11-25 01:32:41.464 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 01:32:41.466 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 01:32:42.146 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:32:42.354 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 01:32:42.939 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 01:32:43.081 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:32:43.084 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:32:43.575 [INFO] Clicked button: Refresh
+2025-11-25 01:32:43.629 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 01:32:43.631 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:32:43.632 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:32:43.744 [STEP] Scenario PASSED: TC1_Refresh clears all data after filling mandatory fields
+2025-11-25 01:32:43.755 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:32:44.159 [INFO] Driver disposed.
+2025-11-25 01:32:44.160 [STEP] ===== END SCENARIO =====
+2025-11-25 01:32:44.230 [STEP] ===== START SCENARIO: TC2_Refresh clears all data after filling all fields =====
+2025-11-25 01:32:44.231 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:32:44.232 [INFO] Creating WebDriver: chrome
+2025-11-25 01:32:46.953 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:32:47.537 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:32:47.539 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:32:47.540 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:32:47.540 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:32:49.149 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 01:32:49.150 [INFO] Normalized scenarioType = 'all'
+2025-11-25 01:32:49.151 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 01:32:49.746 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:32:49.945 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 01:32:50.687 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 01:32:51.195 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 01:32:51.435 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 01:32:51.710 [INFO] Clicked checkbox: Female
+2025-11-25 01:32:51.989 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 01:32:51.991 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 01:32:52.221 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 01:32:52.325 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:32:52.326 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:32:52.875 [INFO] Clicked button: Refresh
+2025-11-25 01:32:52.902 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 01:32:52.903 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:32:52.904 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:32:52.991 [STEP] Scenario PASSED: TC2_Refresh clears all data after filling all fields
+2025-11-25 01:32:52.992 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:32:53.847 [INFO] Driver disposed.
+2025-11-25 01:32:53.849 [STEP] ===== END SCENARIO =====
+2025-11-25 01:32:53.860 [STEP] ===== START SCENARIO: TC3_Refresh clears data after filling few fields =====
+2025-11-25 01:32:53.861 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:32:53.862 [INFO] Creating WebDriver: chrome
+2025-11-25 01:32:56.754 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:32:57.340 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:32:57.341 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:32:57.342 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:32:57.343 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:32:59.113 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 01:32:59.116 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 01:32:59.117 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 01:32:59.706 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:33:00.219 [INFO] Clicked button: Refresh
+2025-11-25 01:33:00.251 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 01:33:00.253 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:00.260 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:00.365 [STEP] Scenario PASSED: TC3_Refresh clears data after filling few fields
+2025-11-25 01:33:00.366 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:00.665 [INFO] Driver disposed.
+2025-11-25 01:33:00.666 [STEP] ===== END SCENARIO =====
+2025-11-25 01:33:00.675 [STEP] ===== START SCENARIO: TC4_Refresh on empty form =====
+2025-11-25 01:33:00.679 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:33:00.681 [INFO] Creating WebDriver: chrome
+2025-11-25 01:33:04.043 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:33:04.532 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:33:04.533 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:04.535 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:04.535 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:33:06.081 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 01:33:06.082 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 01:33:06.083 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:33:06.554 [INFO] Clicked button: Refresh
+2025-11-25 01:33:06.575 [STEP] Executing Step: the form should remain empty and page reloads without error
+2025-11-25 01:33:06.576 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:06.577 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:06.683 [STEP] Scenario PASSED: TC4_Refresh on empty form
+2025-11-25 01:33:06.683 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:06.964 [INFO] Driver disposed.
+2025-11-25 01:33:06.965 [STEP] ===== END SCENARIO =====
+2025-11-25 01:33:07.004 [STEP] ===== START SCENARIO: Reset after partial fill =====
+2025-11-25 01:33:07.006 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:33:07.015 [INFO] Creating WebDriver: chrome
+2025-11-25 01:33:09.834 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:33:10.277 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:33:10.278 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:10.279 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:10.279 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:33:12.002 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 01:33:12.003 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 01:33:12.006 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 01:33:12.574 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 01:33:12.702 [INFO] Clicked button: Reset
+2025-11-25 01:33:12.730 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 01:33:12.732 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:12.732 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:12.802 [STEP] Scenario PASSED: Reset after partial fill
+2025-11-25 01:33:12.803 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:13.175 [INFO] Driver disposed.
+2025-11-25 01:33:13.175 [STEP] ===== END SCENARIO =====
+2025-11-25 01:33:13.185 [STEP] ===== START SCENARIO: Reset clears all data =====
+2025-11-25 01:33:13.187 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:33:13.192 [INFO] Creating WebDriver: chrome
+2025-11-25 01:33:15.872 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:33:16.365 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:33:16.366 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:16.367 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:16.368 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:33:18.140 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 01:33:18.140 [INFO] Normalized scenarioType = 'all'
+2025-11-25 01:33:18.141 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 01:33:18.738 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:33:18.928 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 01:33:19.626 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 01:33:20.025 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 01:33:20.378 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 01:33:20.502 [INFO] Clicked checkbox: Female
+2025-11-25 01:33:20.820 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 01:33:20.821 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 01:33:21.039 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 01:33:21.135 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:33:21.135 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 01:33:21.241 [INFO] Clicked button: Reset
+2025-11-25 01:33:21.270 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 01:33:21.271 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:21.272 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:21.355 [STEP] Scenario PASSED: Reset clears all data
+2025-11-25 01:33:21.356 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:21.720 [INFO] Driver disposed.
+2025-11-25 01:33:21.720 [STEP] ===== END SCENARIO =====
+2025-11-25 01:33:21.747 [STEP] ===== START SCENARIO: Reset clears mandatory data =====
+2025-11-25 01:33:21.749 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:33:21.750 [INFO] Creating WebDriver: chrome
+2025-11-25 01:33:24.475 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:33:24.913 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:33:24.914 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:24.915 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:24.915 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:33:27.154 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 01:33:27.155 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 01:33:27.156 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 01:33:27.751 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:33:27.953 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 01:33:28.563 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 01:33:28.697 [INFO] Clicked button: Reset
+2025-11-25 01:33:28.734 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 01:33:28.734 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:28.735 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:28.823 [STEP] Scenario PASSED: Reset clears mandatory data
+2025-11-25 01:33:28.824 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:29.119 [INFO] Driver disposed.
+2025-11-25 01:33:29.119 [STEP] ===== END SCENARIO =====
+2025-11-25 01:33:29.131 [STEP] ===== START SCENARIO: Reset on empty form =====
+2025-11-25 01:33:29.136 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:33:29.138 [INFO] Creating WebDriver: chrome
+2025-11-25 01:33:31.671 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:33:32.140 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:33:32.141 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:32.142 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:32.143 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:33:34.078 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 01:33:34.079 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 01:33:34.080 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 01:33:34.184 [INFO] Clicked button: Reset
+2025-11-25 01:33:34.217 [STEP] Executing Step: the form should remain empty and no error is shown
+2025-11-25 01:33:34.219 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:34.220 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:34.331 [STEP] Scenario PASSED: Reset on empty form
+2025-11-25 01:33:34.332 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:34.630 [INFO] Driver disposed.
+2025-11-25 01:33:34.631 [STEP] ===== END SCENARIO =====
+2025-11-25 01:33:34.650 [STEP] ===== START SCENARIO: Submit with all fields =====
+2025-11-25 01:33:34.651 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:33:34.652 [INFO] Creating WebDriver: chrome
+2025-11-25 01:33:37.288 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:33:37.840 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:33:37.843 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:37.845 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:37.847 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:33:40.075 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 01:33:40.076 [INFO] Normalized scenarioType = 'all'
+2025-11-25 01:33:40.077 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 01:33:40.653 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:33:40.899 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 01:33:41.405 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 01:33:41.896 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 01:33:42.057 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 01:33:42.168 [INFO] Clicked checkbox: Female
+2025-11-25 01:33:42.464 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 01:33:42.465 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 01:33:42.657 [STEP] Executing Step: user fills additional information in iframe for "all"
+2025-11-25 01:33:42.968 [STEP] Executing Step: user uploads attachment file for "all"
+2025-11-25 01:33:43.063 [INFO] Uploaded attachment: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\TestData\Attachment\Capture.JPG
+2025-11-25 01:33:43.065 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 01:33:43.170 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:33:43.171 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 01:33:43.304 [INFO] Clicked button: Submit
+2025-11-25 01:33:43.468 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 01:33:43.470 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:43.568 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 01:33:44.186 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 01:33:44.189 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 01:33:44.362 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:44.366 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:44.423 [STEP] Scenario PASSED: Submit with all fields
+2025-11-25 01:33:44.424 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:44.773 [INFO] Driver disposed.
+2025-11-25 01:33:44.774 [STEP] ===== END SCENARIO =====
+2025-11-25 01:33:44.789 [STEP] ===== START SCENARIO: Submit with mandatory fields =====
+2025-11-25 01:33:44.795 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:33:44.796 [INFO] Creating WebDriver: chrome
+2025-11-25 01:33:47.488 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:33:48.001 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:33:48.002 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:48.003 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:48.005 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:33:49.996 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 01:33:49.997 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 01:33:49.998 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 01:33:50.647 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:33:50.869 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 01:33:51.487 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 01:33:51.594 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:33:51.596 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 01:33:51.709 [INFO] Clicked button: Submit
+2025-11-25 01:33:51.737 [STEP] Executing Step: the user should see "Submitted Application"
+2025-11-25 01:33:51.861 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 01:33:51.864 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:51.997 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 01:33:52.401 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 01:33:52.404 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 01:33:52.550 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:52.551 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:52.575 [STEP] Scenario PASSED: Submit with mandatory fields
+2025-11-25 01:33:52.577 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:52.999 [INFO] Driver disposed.
+2025-11-25 01:33:53.000 [STEP] ===== END SCENARIO =====
+2025-11-25 01:33:53.009 [STEP] ===== START SCENARIO: Submit without mandatory fields =====
+2025-11-25 01:33:53.010 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:33:53.011 [INFO] Creating WebDriver: chrome
+2025-11-25 01:33:55.608 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:33:56.055 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:33:56.056 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:56.057 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:33:56.058 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:33:58.076 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 01:33:58.077 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 01:33:58.081 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 01:33:58.250 [INFO] Clicked button: Submit
+2025-11-25 01:33:58.800 [STEP] Executing Step: validation errors should be shown for missing mandatory fields
+2025-11-25 01:33:58.802 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:33:59.023 [STEP] Scenario PASSED: Submit without mandatory fields
+2025-11-25 01:33:59.024 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:33:59.326 [INFO] Driver disposed.
+2025-11-25 01:33:59.327 [STEP] ===== END SCENARIO =====
+2025-11-25 01:40:30.450 [STEP] ===== START SCENARIO: TC1_Refresh clears all data after filling mandatory fields =====
+2025-11-25 01:40:30.461 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:40:30.463 [INFO] Creating WebDriver: chrome
+2025-11-25 01:40:38.636 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:40:39.235 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:40:39.263 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:40:39.266 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:40:39.270 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:40:42.101 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 01:40:42.111 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 01:40:42.112 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 01:40:42.115 [INFO] Loaded 4 CSV rows
+2025-11-25 01:40:42.118 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 01:40:42.122 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 01:40:43.456 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:40:43.761 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 01:40:44.614 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 01:40:44.760 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:40:44.768 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:40:45.358 [INFO] Clicked button: Refresh
+2025-11-25 01:40:45.399 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 01:40:45.402 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:40:45.403 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:40:45.602 [STEP] Scenario PASSED: TC1_Refresh clears all data after filling mandatory fields
+2025-11-25 01:40:45.619 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:40:48.319 [INFO] Driver disposed.
+2025-11-25 01:40:48.320 [STEP] ===== END SCENARIO =====
+2025-11-25 01:40:48.445 [STEP] ===== START SCENARIO: TC2_Refresh clears all data after filling all fields =====
+2025-11-25 01:40:48.447 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:40:48.448 [INFO] Creating WebDriver: chrome
+2025-11-25 01:40:52.598 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:40:53.225 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:40:53.226 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:40:53.227 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:40:53.228 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:40:55.028 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 01:40:55.029 [INFO] Normalized scenarioType = 'all'
+2025-11-25 01:40:55.030 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 01:40:55.850 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:40:56.094 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 01:40:56.882 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 01:40:57.345 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 01:40:57.549 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 01:40:57.659 [INFO] Clicked checkbox: Female
+2025-11-25 01:40:57.950 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 01:40:57.951 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 01:40:58.151 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 01:40:58.268 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:40:58.269 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:40:58.906 [INFO] Clicked button: Refresh
+2025-11-25 01:40:58.949 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 01:40:58.950 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:40:58.951 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:40:59.093 [STEP] Scenario PASSED: TC2_Refresh clears all data after filling all fields
+2025-11-25 01:40:59.095 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:40:59.562 [INFO] Driver disposed.
+2025-11-25 01:40:59.562 [STEP] ===== END SCENARIO =====
+2025-11-25 01:40:59.579 [STEP] ===== START SCENARIO: TC3_Refresh clears data after filling few fields =====
+2025-11-25 01:40:59.583 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:40:59.583 [INFO] Creating WebDriver: chrome
+2025-11-25 01:41:03.223 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:41:03.700 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:41:03.707 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:41:03.708 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:41:03.710 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:41:05.661 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 01:41:05.662 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 01:41:05.664 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 01:41:06.804 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:41:07.347 [INFO] Clicked button: Refresh
+2025-11-25 01:41:07.382 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 01:41:07.390 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:41:07.393 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:41:07.516 [STEP] Scenario PASSED: TC3_Refresh clears data after filling few fields
+2025-11-25 01:41:07.517 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:41:08.070 [INFO] Driver disposed.
+2025-11-25 01:41:08.071 [STEP] ===== END SCENARIO =====
+2025-11-25 01:41:08.077 [STEP] ===== START SCENARIO: TC4_Refresh on empty form =====
+2025-11-25 01:41:08.078 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:41:08.079 [INFO] Creating WebDriver: chrome
+2025-11-25 01:41:14.072 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:41:14.860 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:41:14.861 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:41:14.861 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:41:14.862 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:41:27.425 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 01:41:27.662 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 01:41:27.667 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 01:41:28.902 [INFO] Clicked button: Refresh
+2025-11-25 01:41:28.924 [STEP] Executing Step: the form should remain empty and page reloads without error
+2025-11-25 01:41:28.925 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:41:28.926 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:41:29.039 [STEP] Scenario PASSED: TC4_Refresh on empty form
+2025-11-25 01:41:29.040 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:41:30.875 [INFO] Driver disposed.
+2025-11-25 01:41:30.876 [STEP] ===== END SCENARIO =====
+2025-11-25 01:41:30.911 [STEP] ===== START SCENARIO: Reset after partial fill =====
+2025-11-25 01:41:30.912 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:41:30.912 [INFO] Creating WebDriver: chrome
+2025-11-25 01:41:40.653 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:41:41.825 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:41:42.252 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:41:42.253 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:41:42.254 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:41:56.636 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 01:41:56.639 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 01:41:56.640 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 01:41:57.681 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 01:41:57.820 [INFO] Clicked button: Reset
+2025-11-25 01:41:57.853 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 01:41:57.855 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:41:57.856 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:41:57.962 [STEP] Scenario PASSED: Reset after partial fill
+2025-11-25 01:41:57.963 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:41:58.514 [INFO] Driver disposed.
+2025-11-25 01:41:58.514 [STEP] ===== END SCENARIO =====
+2025-11-25 01:41:58.532 [STEP] ===== START SCENARIO: Reset clears all data =====
+2025-11-25 01:41:58.532 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:41:58.533 [INFO] Creating WebDriver: chrome
+2025-11-25 01:42:03.389 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:42:03.867 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:42:03.868 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:42:03.869 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:42:03.870 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:42:05.504 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 01:42:05.506 [INFO] Normalized scenarioType = 'all'
+2025-11-25 01:42:05.508 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 01:42:06.250 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:42:06.501 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 01:42:07.230 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 01:42:07.787 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 01:42:07.995 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 01:42:08.135 [INFO] Clicked checkbox: Female
+2025-11-25 01:42:08.380 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 01:42:08.381 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 01:42:08.573 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 01:42:08.654 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:42:08.655 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 01:42:08.767 [INFO] Clicked button: Reset
+2025-11-25 01:42:08.795 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 01:42:08.796 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:42:08.797 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:42:08.876 [STEP] Scenario PASSED: Reset clears all data
+2025-11-25 01:42:08.877 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:42:09.319 [INFO] Driver disposed.
+2025-11-25 01:42:09.320 [STEP] ===== END SCENARIO =====
+2025-11-25 01:42:09.334 [STEP] ===== START SCENARIO: Reset clears mandatory data =====
+2025-11-25 01:42:09.335 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:42:09.336 [INFO] Creating WebDriver: chrome
+2025-11-25 01:42:13.188 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:42:14.550 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:42:14.551 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:42:14.579 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:42:14.582 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:42:33.307 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 01:42:33.308 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 01:42:33.309 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 01:42:34.399 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:42:34.615 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 01:42:35.073 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 01:42:35.162 [INFO] Clicked button: Reset
+2025-11-25 01:42:35.184 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 01:42:35.189 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:42:35.190 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:42:35.271 [STEP] Scenario PASSED: Reset clears mandatory data
+2025-11-25 01:42:35.272 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:42:38.873 [INFO] Driver disposed.
+2025-11-25 01:42:38.873 [STEP] ===== END SCENARIO =====
+2025-11-25 01:42:38.889 [STEP] ===== START SCENARIO: Reset on empty form =====
+2025-11-25 01:42:38.890 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:42:38.891 [INFO] Creating WebDriver: chrome
+2025-11-25 01:42:42.489 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:42:42.914 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:42:42.916 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:42:42.919 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:42:42.922 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:42:44.923 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 01:42:44.924 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 01:42:44.925 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 01:42:45.046 [INFO] Clicked button: Reset
+2025-11-25 01:42:45.074 [STEP] Executing Step: the form should remain empty and no error is shown
+2025-11-25 01:42:45.075 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:42:45.076 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:42:45.219 [STEP] Scenario PASSED: Reset on empty form
+2025-11-25 01:42:45.220 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:42:45.964 [INFO] Driver disposed.
+2025-11-25 01:42:45.965 [STEP] ===== END SCENARIO =====
+2025-11-25 01:42:46.005 [STEP] ===== START SCENARIO: Submit with all fields =====
+2025-11-25 01:42:46.006 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:42:46.007 [INFO] Creating WebDriver: chrome
+2025-11-25 01:42:50.272 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:42:51.157 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:42:51.211 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:42:51.212 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:42:51.213 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:42:57.833 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 01:42:57.834 [INFO] Normalized scenarioType = 'all'
+2025-11-25 01:42:57.835 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 01:42:58.555 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:42:58.785 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 01:42:59.386 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 01:42:59.873 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 01:43:00.075 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 01:43:00.167 [INFO] Clicked checkbox: Female
+2025-11-25 01:43:00.451 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 01:43:00.452 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 01:43:00.667 [STEP] Executing Step: user fills additional information in iframe for "all"
+2025-11-25 01:43:01.253 [STEP] Executing Step: user uploads attachment file for "all"
+2025-11-25 01:43:01.326 [INFO] Uploaded attachment: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\TestData\Attachment\Capture.JPG
+2025-11-25 01:43:01.328 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 01:43:01.662 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:43:01.667 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 01:43:03.476 [INFO] Clicked button: Submit
+2025-11-25 01:43:03.924 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 01:43:03.952 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:43:03.990 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 01:43:05.285 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 01:43:05.290 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 01:43:06.021 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:43:06.022 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:43:06.052 [STEP] Scenario PASSED: Submit with all fields
+2025-11-25 01:43:06.054 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:43:06.647 [INFO] Driver disposed.
+2025-11-25 01:43:06.648 [STEP] ===== END SCENARIO =====
+2025-11-25 01:43:06.656 [STEP] ===== START SCENARIO: Submit with mandatory fields =====
+2025-11-25 01:43:06.657 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:43:06.658 [INFO] Creating WebDriver: chrome
+2025-11-25 01:43:09.338 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:43:09.739 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:43:09.740 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:43:09.741 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:43:09.742 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:43:11.264 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 01:43:11.265 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 01:43:11.266 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 01:43:11.934 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 01:43:12.124 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 01:43:12.777 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 01:43:12.890 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 01:43:12.891 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 01:43:13.014 [INFO] Clicked button: Submit
+2025-11-25 01:43:13.060 [STEP] Executing Step: the user should see "Submitted Application"
+2025-11-25 01:43:13.157 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 01:43:13.158 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:43:13.301 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 01:43:13.749 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 01:43:13.751 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 01:43:13.906 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:43:13.906 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:43:13.931 [STEP] Scenario PASSED: Submit with mandatory fields
+2025-11-25 01:43:13.932 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:43:14.334 [INFO] Driver disposed.
+2025-11-25 01:43:14.335 [STEP] ===== END SCENARIO =====
+2025-11-25 01:43:14.344 [STEP] ===== START SCENARIO: Submit without mandatory fields =====
+2025-11-25 01:43:14.346 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 01:43:14.347 [INFO] Creating WebDriver: chrome
+2025-11-25 01:43:16.988 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 01:43:17.409 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 01:43:17.411 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:43:17.412 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 01:43:17.412 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 01:43:19.016 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 01:43:19.016 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 01:43:19.017 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 01:43:19.141 [INFO] Clicked button: Submit
+2025-11-25 01:43:19.163 [STEP] Executing Step: validation errors should be shown for missing mandatory fields
+2025-11-25 01:43:19.164 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 01:43:19.224 [STEP] Scenario PASSED: Submit without mandatory fields
+2025-11-25 01:43:19.224 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 01:43:19.544 [INFO] Driver disposed.
+2025-11-25 01:43:19.545 [STEP] ===== END SCENARIO =====
+2025-11-25 02:18:04.001 [STEP] ===== START SCENARIO: TC1_Refresh clears all data after filling mandatory fields =====
+2025-11-25 02:18:04.007 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:18:04.008 [INFO] Creating WebDriver: chrome
+2025-11-25 02:18:07.766 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:18:08.266 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:18:08.276 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:08.278 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:08.281 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:18:10.087 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 02:18:10.090 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 02:18:10.091 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 02:18:10.092 [INFO] Loaded 4 CSV rows
+2025-11-25 02:18:10.094 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 02:18:10.095 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 02:18:10.653 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:18:10.899 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 02:18:11.446 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 02:18:11.552 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:18:11.556 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 02:18:12.096 [INFO] Clicked button: Refresh
+2025-11-25 02:18:12.147 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 02:18:12.149 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:12.149 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:12.248 [STEP] Scenario PASSED: TC1_Refresh clears all data after filling mandatory fields
+2025-11-25 02:18:12.258 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:18:12.585 [INFO] Driver disposed.
+2025-11-25 02:18:12.586 [STEP] ===== END SCENARIO =====
+2025-11-25 02:18:12.650 [STEP] ===== START SCENARIO: TC2_Refresh clears all data after filling all fields =====
+2025-11-25 02:18:12.651 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:18:12.652 [INFO] Creating WebDriver: chrome
+2025-11-25 02:18:16.011 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:18:16.475 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:18:16.478 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:16.488 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:16.491 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:18:18.023 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 02:18:18.024 [INFO] Normalized scenarioType = 'all'
+2025-11-25 02:18:18.025 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 02:18:18.725 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:18:18.899 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 02:18:19.537 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 02:18:19.821 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 02:18:20.046 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 02:18:20.162 [INFO] Clicked checkbox: Female
+2025-11-25 02:18:20.470 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 02:18:20.471 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 02:18:20.693 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 02:18:20.887 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:18:20.888 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 02:18:21.421 [INFO] Clicked button: Refresh
+2025-11-25 02:18:21.462 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 02:18:21.463 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:21.463 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:21.599 [STEP] Scenario PASSED: TC2_Refresh clears all data after filling all fields
+2025-11-25 02:18:21.600 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:18:21.844 [INFO] Driver disposed.
+2025-11-25 02:18:21.845 [STEP] ===== END SCENARIO =====
+2025-11-25 02:18:21.852 [STEP] ===== START SCENARIO: TC3_Refresh clears data after filling few fields =====
+2025-11-25 02:18:21.853 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:18:21.854 [INFO] Creating WebDriver: chrome
+2025-11-25 02:18:24.412 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:18:24.840 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:18:24.841 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:24.843 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:24.844 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:18:27.054 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 02:18:27.055 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 02:18:27.056 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 02:18:27.651 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 02:18:28.145 [INFO] Clicked button: Refresh
+2025-11-25 02:18:28.182 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 02:18:28.184 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:28.185 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:28.290 [STEP] Scenario PASSED: TC3_Refresh clears data after filling few fields
+2025-11-25 02:18:28.291 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:18:28.537 [INFO] Driver disposed.
+2025-11-25 02:18:28.538 [STEP] ===== END SCENARIO =====
+2025-11-25 02:18:28.544 [STEP] ===== START SCENARIO: TC4_Refresh on empty form =====
+2025-11-25 02:18:28.546 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:18:28.547 [INFO] Creating WebDriver: chrome
+2025-11-25 02:18:31.332 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:18:31.775 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:18:31.777 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:31.778 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:31.782 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:18:33.852 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 02:18:33.853 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 02:18:33.854 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 02:18:34.454 [INFO] Clicked button: Refresh
+2025-11-25 02:18:34.479 [STEP] Executing Step: the form should remain empty and page reloads without error
+2025-11-25 02:18:34.483 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:34.483 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:34.654 [STEP] Scenario PASSED: TC4_Refresh on empty form
+2025-11-25 02:18:34.656 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:18:35.061 [INFO] Driver disposed.
+2025-11-25 02:18:35.064 [STEP] ===== END SCENARIO =====
+2025-11-25 02:18:35.102 [STEP] ===== START SCENARIO: Reset after partial fill =====
+2025-11-25 02:18:35.103 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:18:35.104 [INFO] Creating WebDriver: chrome
+2025-11-25 02:18:38.963 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:18:39.534 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:18:39.535 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:39.536 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:39.538 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:18:41.154 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 02:18:41.155 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 02:18:41.156 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 02:18:41.859 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 02:18:42.085 [INFO] Clicked button: Reset
+2025-11-25 02:18:42.124 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 02:18:42.125 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:42.126 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:42.246 [STEP] Scenario PASSED: Reset after partial fill
+2025-11-25 02:18:42.247 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:18:42.652 [INFO] Driver disposed.
+2025-11-25 02:18:42.653 [STEP] ===== END SCENARIO =====
+2025-11-25 02:18:42.682 [STEP] ===== START SCENARIO: Reset clears all data =====
+2025-11-25 02:18:42.688 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:18:42.693 [INFO] Creating WebDriver: chrome
+2025-11-25 02:18:46.271 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:18:46.846 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:18:46.847 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:46.848 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:46.848 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:18:49.371 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 02:18:49.413 [INFO] Normalized scenarioType = 'all'
+2025-11-25 02:18:49.452 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 02:18:50.325 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:18:50.599 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 02:18:51.486 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 02:18:51.924 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 02:18:52.136 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 02:18:52.275 [INFO] Clicked checkbox: Female
+2025-11-25 02:18:52.546 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 02:18:52.548 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 02:18:52.768 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 02:18:52.889 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:18:52.890 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 02:18:52.966 [INFO] Clicked button: Reset
+2025-11-25 02:18:52.988 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 02:18:52.988 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:52.989 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:53.053 [STEP] Scenario PASSED: Reset clears all data
+2025-11-25 02:18:53.055 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:18:53.302 [INFO] Driver disposed.
+2025-11-25 02:18:53.303 [STEP] ===== END SCENARIO =====
+2025-11-25 02:18:53.315 [STEP] ===== START SCENARIO: Reset clears mandatory data =====
+2025-11-25 02:18:53.320 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:18:53.327 [INFO] Creating WebDriver: chrome
+2025-11-25 02:18:55.858 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:18:56.310 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:18:56.311 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:56.312 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:56.313 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:18:58.007 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 02:18:58.008 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 02:18:58.010 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 02:18:58.600 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:18:58.773 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 02:18:59.218 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 02:18:59.329 [INFO] Clicked button: Reset
+2025-11-25 02:18:59.366 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 02:18:59.367 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:18:59.367 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:18:59.480 [STEP] Scenario PASSED: Reset clears mandatory data
+2025-11-25 02:18:59.480 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:18:59.728 [INFO] Driver disposed.
+2025-11-25 02:18:59.728 [STEP] ===== END SCENARIO =====
+2025-11-25 02:18:59.736 [STEP] ===== START SCENARIO: Reset on empty form =====
+2025-11-25 02:18:59.737 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:18:59.739 [INFO] Creating WebDriver: chrome
+2025-11-25 02:19:02.120 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:19:02.546 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:19:02.546 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:02.547 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:19:02.548 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:19:04.080 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 02:19:04.080 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 02:19:04.082 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 02:19:04.201 [INFO] Clicked button: Reset
+2025-11-25 02:19:04.233 [STEP] Executing Step: the form should remain empty and no error is shown
+2025-11-25 02:19:04.235 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:04.235 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:19:04.364 [STEP] Scenario PASSED: Reset on empty form
+2025-11-25 02:19:04.365 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:19:04.606 [INFO] Driver disposed.
+2025-11-25 02:19:04.607 [STEP] ===== END SCENARIO =====
+2025-11-25 02:19:04.621 [STEP] ===== START SCENARIO: Submit with all fields =====
+2025-11-25 02:19:04.622 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:19:04.623 [INFO] Creating WebDriver: chrome
+2025-11-25 02:19:06.936 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:19:07.409 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:19:07.442 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:07.443 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:19:07.444 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:19:08.942 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 02:19:08.945 [INFO] Normalized scenarioType = 'all'
+2025-11-25 02:19:08.946 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 02:19:09.586 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:19:09.769 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 02:19:10.318 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 02:19:10.610 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 02:19:10.751 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 02:19:10.838 [INFO] Clicked checkbox: Female
+2025-11-25 02:19:11.141 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 02:19:11.143 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 02:19:11.370 [STEP] Executing Step: user fills additional information in iframe for "all"
+2025-11-25 02:19:11.732 [STEP] Executing Step: user uploads attachment file for "all"
+2025-11-25 02:19:11.780 [INFO] Uploaded attachment: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\TestData\Attachment\Capture.JPG
+2025-11-25 02:19:11.782 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 02:19:11.886 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:19:11.887 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 02:19:12.020 [INFO] Clicked button: Submit
+2025-11-25 02:19:12.072 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 02:19:12.075 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:12.143 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 02:19:12.828 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 02:19:12.831 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 02:19:13.002 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:13.003 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:19:13.024 [STEP] Scenario PASSED: Submit with all fields
+2025-11-25 02:19:13.025 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:19:13.340 [INFO] Driver disposed.
+2025-11-25 02:19:13.341 [STEP] ===== END SCENARIO =====
+2025-11-25 02:19:13.351 [STEP] ===== START SCENARIO: Submit with mandatory fields =====
+2025-11-25 02:19:13.353 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:19:13.354 [INFO] Creating WebDriver: chrome
+2025-11-25 02:19:15.761 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:19:16.213 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:19:16.215 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:16.216 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:19:16.218 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:19:17.976 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 02:19:17.977 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 02:19:17.978 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 02:19:18.618 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:19:18.796 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 02:19:19.382 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 02:19:19.487 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:19:19.488 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 02:19:19.618 [INFO] Clicked button: Submit
+2025-11-25 02:19:19.651 [STEP] Executing Step: the user should see "Submitted Application"
+2025-11-25 02:19:19.672 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 02:19:19.674 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:19.778 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 02:19:20.241 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 02:19:20.242 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 02:19:20.366 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:20.367 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:19:20.387 [STEP] Scenario PASSED: Submit with mandatory fields
+2025-11-25 02:19:20.389 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:19:20.784 [INFO] Driver disposed.
+2025-11-25 02:19:20.785 [STEP] ===== END SCENARIO =====
+2025-11-25 02:19:20.794 [STEP] ===== START SCENARIO: Submit without mandatory fields =====
+2025-11-25 02:19:20.797 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:19:20.799 [INFO] Creating WebDriver: chrome
+2025-11-25 02:19:23.340 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:19:23.820 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:19:23.821 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:23.821 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:19:23.822 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:19:25.899 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 02:19:25.900 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 02:19:25.900 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 02:19:26.023 [INFO] Clicked button: Submit
+2025-11-25 02:19:26.056 [STEP] Executing Step: validation errors should be shown for missing mandatory fields
+2025-11-25 02:19:26.057 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:19:26.131 [STEP] Scenario PASSED: Submit without mandatory fields
+2025-11-25 02:19:26.131 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:19:26.392 [INFO] Driver disposed.
+2025-11-25 02:19:26.393 [STEP] ===== END SCENARIO =====
+2025-11-25 02:22:29.849 [STEP] ===== START SCENARIO: TC1_Refresh clears all data after filling mandatory fields =====
+2025-11-25 02:22:29.854 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:22:29.856 [INFO] Creating WebDriver: chrome
+2025-11-25 02:22:33.969 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:22:34.567 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:22:34.578 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:22:34.580 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:22:34.584 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:22:36.146 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 02:22:36.154 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 02:22:36.156 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 02:22:36.160 [INFO] Loaded 4 CSV rows
+2025-11-25 02:22:36.163 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 02:22:36.166 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 02:22:36.895 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:22:37.142 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 02:22:37.862 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 02:22:37.969 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:22:37.972 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 02:22:38.523 [INFO] Clicked button: Refresh
+2025-11-25 02:22:38.610 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 02:22:38.612 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:22:38.613 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:22:38.721 [STEP] Scenario PASSED: TC1_Refresh clears all data after filling mandatory fields
+2025-11-25 02:22:38.734 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:22:39.385 [INFO] Driver disposed.
+2025-11-25 02:22:39.386 [STEP] ===== END SCENARIO =====
+2025-11-25 02:22:39.444 [STEP] ===== START SCENARIO: TC2_Refresh clears all data after filling all fields =====
+2025-11-25 02:22:39.446 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:22:39.447 [INFO] Creating WebDriver: chrome
+2025-11-25 02:22:42.236 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:22:42.698 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:22:42.699 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:22:42.700 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:22:42.701 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:22:44.227 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 02:22:44.229 [INFO] Normalized scenarioType = 'all'
+2025-11-25 02:22:44.231 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 02:22:44.823 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:22:45.012 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 02:22:45.551 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 02:22:45.875 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 02:22:46.064 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 02:22:46.151 [INFO] Clicked checkbox: Female
+2025-11-25 02:22:46.407 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 02:22:46.408 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 02:22:46.617 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 02:22:46.717 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:22:46.719 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 02:22:47.548 [INFO] Clicked button: Refresh
+2025-11-25 02:22:47.595 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 02:22:47.596 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:22:47.597 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:22:47.717 [STEP] Scenario PASSED: TC2_Refresh clears all data after filling all fields
+2025-11-25 02:22:47.719 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:22:48.137 [INFO] Driver disposed.
+2025-11-25 02:22:48.137 [STEP] ===== END SCENARIO =====
+2025-11-25 02:22:48.151 [STEP] ===== START SCENARIO: TC3_Refresh clears data after filling few fields =====
+2025-11-25 02:22:48.152 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:22:48.152 [INFO] Creating WebDriver: chrome
+2025-11-25 02:22:50.747 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:22:51.337 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:22:51.339 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:22:51.341 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:22:51.342 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:22:52.990 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 02:22:52.991 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 02:22:52.992 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 02:22:53.573 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 02:22:54.062 [INFO] Clicked button: Refresh
+2025-11-25 02:22:54.096 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 02:22:54.097 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:22:54.098 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:22:54.200 [STEP] Scenario PASSED: TC3_Refresh clears data after filling few fields
+2025-11-25 02:22:54.201 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:22:54.480 [INFO] Driver disposed.
+2025-11-25 02:22:54.480 [STEP] ===== END SCENARIO =====
+2025-11-25 02:22:54.494 [STEP] ===== START SCENARIO: TC4_Refresh on empty form =====
+2025-11-25 02:22:54.495 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:22:54.495 [INFO] Creating WebDriver: chrome
+2025-11-25 02:22:57.056 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:22:57.554 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:22:57.554 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:22:57.555 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:22:57.555 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:22:59.093 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 02:22:59.094 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 02:22:59.096 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 02:22:59.534 [INFO] Clicked button: Refresh
+2025-11-25 02:22:59.558 [STEP] Executing Step: the form should remain empty and page reloads without error
+2025-11-25 02:22:59.560 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:22:59.561 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:22:59.651 [STEP] Scenario PASSED: TC4_Refresh on empty form
+2025-11-25 02:22:59.652 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:22:59.945 [INFO] Driver disposed.
+2025-11-25 02:22:59.946 [STEP] ===== END SCENARIO =====
+2025-11-25 02:22:59.971 [STEP] ===== START SCENARIO: Reset after partial fill =====
+2025-11-25 02:22:59.972 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:22:59.973 [INFO] Creating WebDriver: chrome
+2025-11-25 02:23:02.721 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:23:03.200 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:23:03.201 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:03.202 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:03.202 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:23:04.951 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 02:23:04.956 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 02:23:04.958 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 02:23:05.648 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 02:23:05.784 [INFO] Clicked button: Reset
+2025-11-25 02:23:05.804 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 02:23:05.805 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:05.806 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:05.901 [STEP] Scenario PASSED: Reset after partial fill
+2025-11-25 02:23:05.901 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:23:06.212 [INFO] Driver disposed.
+2025-11-25 02:23:06.213 [STEP] ===== END SCENARIO =====
+2025-11-25 02:23:06.224 [STEP] ===== START SCENARIO: Reset clears all data =====
+2025-11-25 02:23:06.227 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:23:06.228 [INFO] Creating WebDriver: chrome
+2025-11-25 02:23:09.012 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:23:09.523 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:23:09.524 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:09.525 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:09.526 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:23:11.078 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 02:23:11.080 [INFO] Normalized scenarioType = 'all'
+2025-11-25 02:23:11.081 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 02:23:11.702 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:23:11.932 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 02:23:12.448 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 02:23:12.787 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 02:23:12.975 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 02:23:13.068 [INFO] Clicked checkbox: Female
+2025-11-25 02:23:13.313 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 02:23:13.314 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 02:23:13.522 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 02:23:13.629 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:23:13.632 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 02:23:13.735 [INFO] Clicked button: Reset
+2025-11-25 02:23:13.764 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 02:23:13.765 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:13.766 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:13.833 [STEP] Scenario PASSED: Reset clears all data
+2025-11-25 02:23:13.834 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:23:14.139 [INFO] Driver disposed.
+2025-11-25 02:23:14.140 [STEP] ===== END SCENARIO =====
+2025-11-25 02:23:14.147 [STEP] ===== START SCENARIO: Reset clears mandatory data =====
+2025-11-25 02:23:14.150 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:23:14.151 [INFO] Creating WebDriver: chrome
+2025-11-25 02:23:16.799 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:23:17.275 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:23:17.276 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:17.277 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:17.278 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:23:18.961 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 02:23:18.962 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 02:23:18.963 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 02:23:19.596 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:23:19.769 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 02:23:20.340 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 02:23:20.438 [INFO] Clicked button: Reset
+2025-11-25 02:23:20.470 [STEP] Executing Step: all entered data should be cleared and form returns to initial state
+2025-11-25 02:23:20.470 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:20.471 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:20.546 [STEP] Scenario PASSED: Reset clears mandatory data
+2025-11-25 02:23:20.546 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:23:20.883 [INFO] Driver disposed.
+2025-11-25 02:23:20.883 [STEP] ===== END SCENARIO =====
+2025-11-25 02:23:20.895 [STEP] ===== START SCENARIO: Reset on empty form =====
+2025-11-25 02:23:20.896 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:23:20.896 [INFO] Creating WebDriver: chrome
+2025-11-25 02:23:23.575 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:23:24.101 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:23:24.102 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:24.103 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:24.103 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:23:26.050 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 02:23:26.051 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 02:23:26.053 [STEP] Executing Step: the user clicks the "Reset" button
+2025-11-25 02:23:26.151 [INFO] Clicked button: Reset
+2025-11-25 02:23:26.177 [STEP] Executing Step: the form should remain empty and no error is shown
+2025-11-25 02:23:26.178 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:26.179 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:26.271 [STEP] Scenario PASSED: Reset on empty form
+2025-11-25 02:23:26.272 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:23:26.559 [INFO] Driver disposed.
+2025-11-25 02:23:26.560 [STEP] ===== END SCENARIO =====
+2025-11-25 02:23:26.581 [STEP] ===== START SCENARIO: Submit with all fields =====
+2025-11-25 02:23:26.584 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:23:26.585 [INFO] Creating WebDriver: chrome
+2025-11-25 02:23:29.077 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:23:29.539 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:23:29.539 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:29.540 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:29.541 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:23:31.042 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 02:23:31.043 [INFO] Normalized scenarioType = 'all'
+2025-11-25 02:23:31.045 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 02:23:31.636 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:23:31.845 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 02:23:32.334 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 02:23:32.658 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 02:23:32.841 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 02:23:32.935 [INFO] Clicked checkbox: Female
+2025-11-25 02:23:33.192 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 02:23:33.194 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 02:23:33.396 [STEP] Executing Step: user fills additional information in iframe for "all"
+2025-11-25 02:23:33.698 [STEP] Executing Step: user uploads attachment file for "all"
+2025-11-25 02:23:33.752 [INFO] Uploaded attachment: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\TestData\Attachment\Capture.JPG
+2025-11-25 02:23:33.754 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 02:23:33.838 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:23:33.839 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 02:23:33.945 [INFO] Clicked button: Submit
+2025-11-25 02:23:34.098 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 02:23:34.100 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:34.151 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 02:23:34.795 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 02:23:34.798 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 02:23:34.957 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:34.958 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:34.980 [STEP] Scenario PASSED: Submit with all fields
+2025-11-25 02:23:34.981 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:23:35.334 [INFO] Driver disposed.
+2025-11-25 02:23:35.335 [STEP] ===== END SCENARIO =====
+2025-11-25 02:23:35.345 [STEP] ===== START SCENARIO: Submit with mandatory fields =====
+2025-11-25 02:23:35.350 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:23:35.356 [INFO] Creating WebDriver: chrome
+2025-11-25 02:23:37.930 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:23:38.401 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:23:38.403 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:38.405 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:38.406 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:23:39.970 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 02:23:39.972 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 02:23:39.974 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 02:23:40.563 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 02:23:40.748 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 02:23:41.283 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 02:23:41.406 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 02:23:41.407 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 02:23:41.504 [INFO] Clicked button: Submit
+2025-11-25 02:23:41.551 [STEP] Executing Step: the user should see "Submitted Application"
+2025-11-25 02:23:41.725 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 02:23:41.729 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:41.920 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 02:23:42.185 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 02:23:42.187 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 02:23:42.309 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:42.310 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:42.355 [STEP] Scenario PASSED: Submit with mandatory fields
+2025-11-25 02:23:42.356 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:23:42.738 [INFO] Driver disposed.
+2025-11-25 02:23:42.738 [STEP] ===== END SCENARIO =====
+2025-11-25 02:23:42.744 [STEP] ===== START SCENARIO: Submit without mandatory fields =====
+2025-11-25 02:23:42.744 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 02:23:42.745 [INFO] Creating WebDriver: chrome
+2025-11-25 02:23:45.326 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 02:23:45.929 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 02:23:45.930 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:45.931 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 02:23:45.932 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 02:23:48.146 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 02:23:48.147 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 02:23:48.148 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 02:23:48.355 [INFO] Clicked button: Submit
+2025-11-25 02:23:48.420 [STEP] Executing Step: validation errors should be shown for missing mandatory fields
+2025-11-25 02:23:48.422 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 02:23:48.515 [STEP] Scenario PASSED: Submit without mandatory fields
+2025-11-25 02:23:48.516 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 02:23:49.001 [INFO] Driver disposed.
+2025-11-25 02:23:49.002 [STEP] ===== END SCENARIO =====
+2025-11-25 03:22:07.567 [STEP] ===== START SCENARIO: TC1_Refresh clears all data after filling mandatory fields =====
+2025-11-25 03:22:07.575 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 03:22:07.576 [INFO] Creating WebDriver: chrome
+2025-11-25 03:22:12.354 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 03:22:12.878 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 03:22:12.891 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:12.893 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:12.896 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 03:22:15.017 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 03:22:15.024 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 03:22:15.024 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 03:22:15.028 [INFO] Loaded 4 CSV rows
+2025-11-25 03:22:15.032 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 03:22:15.037 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 03:22:15.695 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 03:22:15.867 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 03:22:16.561 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 03:22:16.684 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 03:22:16.687 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 03:22:17.272 [INFO] Clicked button: Refresh
+2025-11-25 03:22:17.401 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 03:22:17.404 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:17.405 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:17.560 [STEP] Scenario PASSED: TC1_Refresh clears all data after filling mandatory fields
+2025-11-25 03:22:17.574 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 03:22:18.118 [INFO] Driver disposed.
+2025-11-25 03:22:18.119 [STEP] ===== END SCENARIO =====
+2025-11-25 03:22:18.192 [STEP] ===== START SCENARIO: TC2_Refresh clears all data after filling all fields =====
+2025-11-25 03:22:18.193 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 03:22:18.194 [INFO] Creating WebDriver: chrome
+2025-11-25 03:22:21.075 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 03:22:21.506 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 03:22:21.507 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:21.508 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:21.508 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 03:22:23.257 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 03:22:23.258 [INFO] Normalized scenarioType = 'all'
+2025-11-25 03:22:23.259 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 03:22:23.854 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 03:22:24.039 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 03:22:24.605 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 03:22:25.046 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 03:22:25.247 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 03:22:25.362 [INFO] Clicked checkbox: Female
+2025-11-25 03:22:25.623 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 03:22:25.626 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 03:22:25.804 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 03:22:25.909 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 03:22:25.910 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 03:22:26.375 [INFO] Clicked button: Refresh
+2025-11-25 03:22:26.408 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 03:22:26.412 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:26.416 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:26.565 [STEP] Scenario PASSED: TC2_Refresh clears all data after filling all fields
+2025-11-25 03:22:26.566 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 03:22:26.931 [INFO] Driver disposed.
+2025-11-25 03:22:26.932 [STEP] ===== END SCENARIO =====
+2025-11-25 03:22:26.945 [STEP] ===== START SCENARIO: TC3_Refresh clears data after filling few fields =====
+2025-11-25 03:22:26.951 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 03:22:26.952 [INFO] Creating WebDriver: chrome
+2025-11-25 03:22:29.650 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 03:22:30.109 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 03:22:30.109 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:30.110 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:30.111 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 03:22:31.712 [STEP] Executing Step: test data for "partial" is loaded from CSV
+2025-11-25 03:22:31.712 [INFO] Normalized scenarioType = 'partial'
+2025-11-25 03:22:31.713 [STEP] Executing Step: user enters username, email, password and confirmPassword for "partial"
+2025-11-25 03:22:32.281 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 03:22:32.721 [INFO] Clicked button: Refresh
+2025-11-25 03:22:32.753 [STEP] Executing Step: all entered data should be cleared and page reloads successfully
+2025-11-25 03:22:32.755 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:32.756 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:32.884 [STEP] Scenario PASSED: TC3_Refresh clears data after filling few fields
+2025-11-25 03:22:32.885 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 03:22:33.188 [INFO] Driver disposed.
+2025-11-25 03:22:33.189 [STEP] ===== END SCENARIO =====
+2025-11-25 03:22:33.202 [STEP] ===== START SCENARIO: TC4_Refresh on empty form =====
+2025-11-25 03:22:33.211 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 03:22:33.214 [INFO] Creating WebDriver: chrome
+2025-11-25 03:22:36.407 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 03:22:36.823 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 03:22:36.824 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:36.824 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:36.825 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 03:22:38.721 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 03:22:38.721 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 03:22:38.722 [STEP] Executing Step: the user clicks the "Refresh" button
+2025-11-25 03:22:39.172 [INFO] Clicked button: Refresh
+2025-11-25 03:22:39.200 [STEP] Executing Step: the form should remain empty and page reloads without error
+2025-11-25 03:22:39.201 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:39.202 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:39.298 [STEP] Scenario PASSED: TC4_Refresh on empty form
+2025-11-25 03:22:39.300 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 03:22:39.570 [INFO] Driver disposed.
+2025-11-25 03:22:39.571 [STEP] ===== END SCENARIO =====
+2025-11-25 03:22:39.599 [STEP] ===== START SCENARIO: Submit with all fields =====
+2025-11-25 03:22:39.599 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 03:22:39.600 [INFO] Creating WebDriver: chrome
+2025-11-25 03:22:41.954 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 03:22:42.447 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 03:22:42.449 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:42.451 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:42.452 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 03:22:44.266 [STEP] Executing Step: test data for "all" is loaded from CSV
+2025-11-25 03:22:44.266 [INFO] Normalized scenarioType = 'all'
+2025-11-25 03:22:44.267 [STEP] Executing Step: user enters username, email, password and confirmPassword for "all"
+2025-11-25 03:22:44.889 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 03:22:45.078 [STEP] Executing Step: enters subscreen names and clicks Save for "all"
+2025-11-25 03:22:45.591 [STEP] Executing Step: user fills phone number and date of birth for "all"
+2025-11-25 03:22:45.942 [STEP] Executing Step: user selects Country of Origin
+2025-11-25 03:22:46.111 [STEP] Executing Step: user selects gender and communication checkbox for "all"
+2025-11-25 03:22:46.218 [INFO] Clicked checkbox: Female
+2025-11-25 03:22:46.509 [INFO] Clicked checkbox: I allow to contact me via email or phone
+2025-11-25 03:22:46.510 [STEP] Executing Step: user enters address and selects car make for "all"
+2025-11-25 03:22:46.712 [STEP] Executing Step: user fills additional information in iframe for "all"
+2025-11-25 03:22:47.008 [STEP] Executing Step: user uploads attachment file for "all"
+2025-11-25 03:22:47.047 [INFO] Uploaded attachment: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\TestData\Attachment\Capture.JPG
+2025-11-25 03:22:47.048 [STEP] Executing Step: user accepts Privacy Policy based on "all" data
+2025-11-25 03:22:47.121 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 03:22:47.122 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 03:22:47.286 [INFO] Clicked button: Submit
+2025-11-25 03:22:47.395 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 03:22:47.401 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:47.559 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 03:22:48.143 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 03:22:48.146 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 03:22:48.300 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:48.305 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:48.329 [STEP] Scenario PASSED: Submit with all fields
+2025-11-25 03:22:48.329 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 03:22:48.874 [INFO] Driver disposed.
+2025-11-25 03:22:48.875 [STEP] ===== END SCENARIO =====
+2025-11-25 03:22:48.884 [STEP] ===== START SCENARIO: Submit with mandatory fields =====
+2025-11-25 03:22:48.885 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 03:22:48.886 [INFO] Creating WebDriver: chrome
+2025-11-25 03:22:51.358 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 03:22:51.821 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 03:22:51.822 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:51.823 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:51.823 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 03:22:53.369 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 03:22:53.370 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 03:22:53.371 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 03:22:54.028 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 03:22:54.389 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 03:22:54.937 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 03:22:55.054 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 03:22:55.055 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 03:22:55.188 [INFO] Clicked button: Submit
+2025-11-25 03:22:55.285 [STEP] Executing Step: the user should see "Submitted Application"
+2025-11-25 03:22:55.331 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 03:22:55.332 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:55.582 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 03:22:55.914 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 03:22:55.915 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 03:22:56.619 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:22:56.620 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:22:56.657 [STEP] Scenario PASSED: Submit with mandatory fields
+2025-11-25 03:22:56.659 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 03:22:57.022 [INFO] Driver disposed.
+2025-11-25 03:22:57.023 [STEP] ===== END SCENARIO =====
+2025-11-25 03:22:57.029 [STEP] ===== START SCENARIO: Submit without mandatory fields =====
+2025-11-25 03:22:57.032 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 03:22:57.039 [INFO] Creating WebDriver: chrome
+2025-11-25 03:22:59.536 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 03:23:00.007 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 03:23:00.008 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:23:00.009 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 03:23:00.009 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 03:23:01.562 [STEP] Executing Step: test data for "empty" is loaded from CSV
+2025-11-25 03:23:01.563 [INFO] Normalized scenarioType = 'empty'
+2025-11-25 03:23:01.565 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 03:23:01.700 [INFO] Clicked button: Submit
+2025-11-25 03:23:01.727 [STEP] Executing Step: validation errors should be shown for missing mandatory fields
+2025-11-25 03:23:01.728 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 03:23:01.793 [STEP] Scenario PASSED: Submit without mandatory fields
+2025-11-25 03:23:01.794 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 03:23:02.085 [INFO] Driver disposed.
+2025-11-25 03:23:02.086 [STEP] ===== END SCENARIO =====
+2025-11-25 11:26:43.351 [STEP] ===== START SCENARIO: Submit with mandatory fields =====
+2025-11-25 11:26:43.388 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 11:26:43.391 [INFO] Creating WebDriver: chrome
+2025-11-25 11:26:51.437 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 11:26:51.915 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 11:26:51.934 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 11:26:51.937 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 11:26:51.963 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 11:26:55.338 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 11:26:55.349 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 11:26:55.350 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 11:26:55.353 [INFO] Loaded 4 CSV rows
+2025-11-25 11:26:55.356 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 11:26:55.363 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 11:26:57.863 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 11:26:58.556 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 11:26:59.782 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 11:26:59.945 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 11:26:59.951 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 11:27:00.415 [INFO] Clicked button: Submit
+2025-11-25 11:27:00.799 [STEP] Executing Step: the user should see "Submitted Application"
+2025-11-25 11:27:00.822 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 11:27:00.826 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 11:27:00.849 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 11:27:01.228 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 11:27:01.232 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 11:27:01.964 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 11:27:01.966 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 11:27:02.017 [STEP] Scenario PASSED: Submit with mandatory fields
+2025-11-25 11:27:02.044 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 11:27:03.357 [INFO] Driver disposed.
+2025-11-25 11:27:03.359 [STEP] ===== END SCENARIO =====
+2025-11-25 11:33:21.026 [STEP] ===== START SCENARIO: Submit with mandatory fields =====
+2025-11-25 11:33:21.036 [DEBUG] ConfigReader: TestSettings:Browser = Chrome
+2025-11-25 11:33:21.038 [INFO] Creating WebDriver: chrome
+2025-11-25 11:33:28.776 [DEBUG] ConfigReader: TestSettings:ImplicitWaitSeconds = 5
+2025-11-25 11:33:29.310 [STEP] Executing Step: the user is on the "Get a Quote" page
+2025-11-25 11:33:29.336 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 11:33:29.340 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 11:33:29.359 [INFO] Navigating to https://skryabin.com/market/quote.html
+2025-11-25 11:33:31.144 [STEP] Executing Step: test data for "mandatory" is loaded from CSV
+2025-11-25 11:33:31.150 [DEBUG] ConfigReader: TestData:CsvPath = TestData/TestData.csv
+2025-11-25 11:33:31.151 [INFO] Loading CSV: C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\bin\Debug\net6.0\TestData/TestData.csv
+2025-11-25 11:33:31.153 [INFO] Loaded 4 CSV rows
+2025-11-25 11:33:31.155 [INFO] Normalized scenarioType = 'mandatory'
+2025-11-25 11:33:31.157 [STEP] Executing Step: user enters username, email, password and confirmPassword for "mandatory"
+2025-11-25 11:33:33.042 [STEP] Executing Step: clicks on Name and navigates to subscreen
+2025-11-25 11:33:33.995 [STEP] Executing Step: enters subscreen names and clicks Save for "mandatory"
+2025-11-25 11:33:35.568 [STEP] Executing Step: user accepts Privacy Policy based on "mandatory" data
+2025-11-25 11:33:35.720 [INFO] Clicked checkbox: I have read and accept Privacy Policy.
+2025-11-25 11:33:35.724 [STEP] Executing Step: the user clicks the "Submit" button
+2025-11-25 11:33:36.252 [INFO] Clicked button: Submit
+2025-11-25 11:33:36.418 [STEP] Executing Step: the user should see "Submitted Application"
+2025-11-25 11:33:36.449 [STEP] Executing Step: the submitted application page should be displayed
+2025-11-25 11:33:36.451 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 11:33:36.492 [STEP] Executing Step: the submitted details should be stored in a notepad file
+2025-11-25 11:33:37.136 [DEBUG] ConfigReader: TestData:SubmittedApplicationsPath = TestData/SubmittedApplications.txt
+2025-11-25 11:33:37.138 [STEP] Executing Step: the Return button should be visible and navigates back to Get a Quote when clicked
+2025-11-25 11:33:37.286 [DEBUG] ConfigReader: TestSettings:ExplicitWaitSeconds = 10
+2025-11-25 11:33:37.287 [DEBUG] ConfigReader: TestSettings:BaseUrl = https://skryabin.com/market/quote.html
+2025-11-25 11:33:37.376 [STEP] Scenario PASSED: Submit with mandatory fields
+2025-11-25 11:33:37.424 [ERROR] ERROR in AfterScenario hook
+System.ArgumentNullException: Value cannot be null. (Parameter 'key')
+   at System.ThrowHelper.ThrowArgumentNullException(String name)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.TryGetValue(TKey key, TValue& value)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.get_Item(TKey key)
+   at Allure.Commons.Storage.AllureStorage.Get[T](String uuid)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(String uuid, Action`1 update)
+   at Allure.Commons.AllureLifecycle.UpdateTestCase(Action`1 update)
+   at QuoteAutomationFramework.Hooks.Hooks.AfterScenario() in C:\Users\Kishore\source\repos\QuoteAutomationFramework\QuoteAutomationFramework\Hooks\Hooks.cs:line 84
+2025-11-25 11:33:38.867 [INFO] Driver disposed.
+2025-11-25 11:33:38.869 [STEP] ===== END SCENARIO =====

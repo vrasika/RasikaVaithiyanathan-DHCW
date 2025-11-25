@@ -1,0 +1,51 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'windows-latest'
+
+parameters:
+- name: testTag
+  type: string
+  default: 'Sanity'
+  displayName: 'Enter Tag (e.g., Sanity, Regression, Submit)'
+
+steps:
+
+# Install .NET 6 SDK
+- task: UseDotNet@2
+  inputs:
+    packageType: 'sdk'
+    version: '6.x'
+
+# Restore packages
+- script: |
+    dotnet restore
+  displayName: 'Restore NuGet Packages'
+
+# Run tests based on tag
+- script: |
+    echo "Running tests for Tag: ${{ parameters.testTag }}"
+    dotnet test --logger trx --filter "Category=${{ parameters.testTag }}"
+  displayName: 'Execute Tests by Tag'
+
+# Publish Test Results
+- task: PublishTestResults@2
+  inputs:
+    testResultsFormat: 'VSTest'
+    testResultsFiles: '**/*.trx'
+    failTaskOnFailedTests: true 
+
+# Generate Allure Report
+- task: AllureReport@1
+  inputs:
+    resultsDir: 'AllureResults'
+    reportDir: 'AllureReport'
+    cleanResults: true
+    cleanReport: true
+  displayName: 'Generate Allure HTML Report'
+
+# Publish Allure Report as Artifact
+- publish: AllureReport
+  artifact: Allure_Report
+  displayName: 'Publish Allure Report'
